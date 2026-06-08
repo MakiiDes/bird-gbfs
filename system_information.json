@@ -1,0 +1,12 @@
+{
+  "last_updated": 1780520257,
+  "ttl": 60,
+  "version": "2.3",
+  "data": {
+    "system_id": "bird_tempe",
+    "language": "en",
+    "name": "Bird Tempe Metro",
+    "timezone": "America/Phoenix",
+    "url": "https://www.bird.co"
+  }
+}

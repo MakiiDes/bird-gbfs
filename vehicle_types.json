@@ -1,0 +1,23 @@
+{
+  "last_updated": 1780520257,
+  "ttl": 60,
+  "version": "2.3",
+  "data": {
+    "vehicle_types": [
+      {
+        "vehicle_type_id": "scooter_standard",
+        "form_factor": "scooter",
+        "propulsion_type": "electric",
+        "max_range_meters": 40000,
+        "name": "Standard e-scooter"
+      },
+      {
+        "vehicle_type_id": "bike_standard",
+        "form_factor": "bicycle",
+        "propulsion_type": "electric_assist",
+        "max_range_meters": 60000,
+        "name": "E-bike"
+      }
+    ]
+  }
+}

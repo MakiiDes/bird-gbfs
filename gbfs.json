@@ -1,0 +1,23 @@
+{
+  "last_updated": 1780520257,
+  "ttl": 60,
+  "version": "2.3",
+  "data": {
+    "en": {
+      "feeds": [
+        {
+          "name": "system_information",
+          "url": "https://YOUR-HOST.example.com/gbfs/system_information.json"
+        },
+        {
+          "name": "vehicle_types",
+          "url": "https://YOUR-HOST.example.com/gbfs/vehicle_types.json"
+        },
+        {
+          "name": "free_bike_status",
+          "url": "https://YOUR-HOST.example.com/gbfs/free_bike_status.json"
+        }
+      ]
+    }
+  }
+}
